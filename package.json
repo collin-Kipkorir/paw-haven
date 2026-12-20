@@ -1,0 +1,14 @@
+{
+  "name": "paw-haven",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Paw Haven Pet Store - online-only pet supplies e-commerce platform",
+  "scripts": {
+    "install:all": "npm --prefix server install && npm --prefix client install",
+    "dev:server": "npm --prefix server run dev",
+    "dev:client": "npm --prefix client run dev",
+    "build": "npm --prefix server run build && npm --prefix client run build",
+    "seed": "npm --prefix server run seed",
+    "test": "npm --prefix server run test"
+  }
+}
