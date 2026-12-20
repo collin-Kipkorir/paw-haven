@@ -12,7 +12,9 @@ export const NODE_ENV = process.env.NODE_ENV || 'development';
 export const IS_PRODUCTION = NODE_ENV === 'production';
 export const PORT = Number(process.env.PORT || 3001);
 
-export const DATA_DIR = process.env.DATA_DIR || path.join(SERVER_ROOT, 'data');
+export const DATA_DIR =
+  process.env.DATA_DIR ||
+  (process.env.VERCEL ? '/tmp/pawhaven' : path.join(SERVER_ROOT, 'data'));
 fs.mkdirSync(DATA_DIR, { recursive: true });
 
 export const DATABASE_PATH = process.env.DATABASE_PATH || path.join(DATA_DIR, 'pawhaven.db');
